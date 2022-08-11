@@ -10,7 +10,11 @@ WILMA <br/>
 - [Course Enrolment System](https://github.com/nathansnow1981/course-enrolment-system) `CRUD Operations` `File Structure` `Spring Profiles` `H2` `MySQL`
 - [Modular Enrolment System](https://github.com/nathansnow1981/modular-enrolment-system) `CRUD Operations` `Multi-Modules` `File Structure` `Spring Profiles` `H2` `MySQL`
 
+    
+- [Relationships](https://gist.github.com/AussieDev81/b766cfb9c00e48e8b2e030c2b93f66dd) *(code snippet only)* `ManyToMany` `OneToMany`
+
 ___
+
 ## Tools we use:
 ### Frameworks 🎡
 [![](https://img.shields.io/badge/spring_boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](#)
